@@ -10,7 +10,8 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
 
-const buttonClassName = "relative z-10 flex flex-col items-center justify-between p-2 hover:text-accent-foreground cursor-pointer transition-colors";
+const buttonClassName =
+	"relative z-10 flex flex-col items-center justify-between p-2 hover:text-accent-foreground cursor-pointer transition-colors";
 
 export function ModeToggle({
 	className,
@@ -61,13 +62,13 @@ export function ModeToggle({
 				value={theme}
 				defaultValue="system"
 				className={cn(
-					"relative flex gap-0 rounded-md bg-popover overflow-hidden backdrop-blur-2xl",
+					"relative flex gap-0 overflow-hidden rounded-md bg-card backdrop-blur-2xl",
 					className,
 				)}
 			>
 				{/* Animated background indicator */}
 				<div
-					className="absolute inset-y-0 w-[33.333%] bg-foreground/10 transition-transform duration-300 ease-in-out"
+					className="absolute inset-y-0 w-[33.333%] bg-secondary transition-transform duration-300 ease-in-out"
 					style={{ transform: `translateX(${getPosition()})` }}
 				/>
 				<Tooltip>

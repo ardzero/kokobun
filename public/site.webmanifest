@@ -1,6 +1,6 @@
 {
-	"name": "Bunestro",
-	"short_name": "Bunestro",
+	"name": "kokobun",
+	"short_name": "kokobun",
 	"icons": [
 		{
 			"src": "/android-chrome-192x192.png",
@@ -13,7 +13,7 @@
 			"type": "image/png"
 		}
 	],
-	"theme_color": "#fbf0df",
-	"background_color": "#2d2b2a",
+	"theme_color": "#fcc688",
+	"background_color": "#fcc688",
 	"display": "standalone"
 }

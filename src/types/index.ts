@@ -16,7 +16,7 @@ export type Author = {
 };
 export type Trobots = "noindex, nofollow" | "index, follow";
 export type TImage = {
-	src: string | SvgComponent;
+	src: string;
 	alt: string;
 	width?: number;
 	height?: number;

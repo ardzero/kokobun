@@ -4,16 +4,16 @@ import type { TSiteData, TtwitterMetaData, TMetadataIcons } from "@/types";
 // in webmanifest, theme_color is the color of the app icon's background and
 export const siteData: TSiteData = {
 	favicon: "/favicon.svg", // .svg / .ico / .png
-	name: "Bunestro - Astro v5 Bun Starter",
-	shortName: "Bunestro",
-	publisher: "bunestro.ardastroid.com",
+	name: "kokobun - Image Optimization Tool",
+	shortName: "kokobun",
+	publisher: "kokobun.ardastroid.com",
 	baseUrl: import.meta.env.SITE, // make sure to change the link in astro.config.mjs
 	description:
-		"Bunestro is a astro v5 starter template with tailwindcss, shadcn and some other cool feature that runs on bun or node",
-	ogImage: { src: "/ogImage.webp", alt: "Bunestro", width: 1200, height: 630 },
+		"kokobun is image converter/optimization tool built with sharp, astro, bun and shadcn ui",
+	ogImage: { src: "/ogImage.webp", alt: "kokobun", width: 1200, height: 630 },
 	metadata_color: {
-		light: "#3A86FF",
-		dark: "#3A86FF",
+		light: "#fcc688",
+		dark: "#fcc688",
 	},
 	author: {
 		name: "Ard Astroid",
