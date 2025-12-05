@@ -255,3 +255,22 @@ export function murmurhash(key: string) {
 
 	return h1 >>> 0;
 }
+
+// format bytes to human readable format (KB, MB, GB)
+export function formatFileSize(bytes: number): string {
+	if (bytes === 0) return "0 Bytes";
+	const k = 1024;
+	const sizes = ["Bytes", "KB", "MB", "GB"];
+	const i = Math.floor(Math.log(bytes) / Math.log(k));
+	return `${parseFloat((bytes / Math.pow(k, i)).toFixed(2))} ${sizes[i]}`;
+}
+
+// calculate percentage reduction between original and optimized file sizes
+export function calculateReduction(
+	original: number,
+	optimized: number,
+): number {
+	if (original === 0) return 0;
+	const reduction = ((original - optimized) / original) * 100;
+	return Math.round(reduction * 100) / 100; // round to 2 decimal places
+}
