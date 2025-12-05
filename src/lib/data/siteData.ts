@@ -10,7 +10,7 @@ export const siteData: TSiteData = {
 	baseUrl: import.meta.env.SITE, // make sure to change the link in astro.config.mjs
 	description:
 		"kokobun is image converter/optimization tool built with sharp, astro, bun and shadcn ui",
-	ogImage: { src: "/ogImage.webp", alt: "kokobun", width: 1200, height: 630 },
+	ogImage: { src: "/ogImage.png", alt: "kokobun", width: 1200, height: 630 },
 	metadata_color: {
 		light: "#fcc688",
 		dark: "#fcc688",
